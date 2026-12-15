@@ -4,6 +4,7 @@
 
 **A modular cognitive engine for autonomous AI agents and game NPCs.**
 
+[![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-0891b2)](VERSION.toml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-0891b2.svg)](LICENSE)
 [![.NET 10](https://img.shields.io/badge/.NET-10-512BD4.svg)](https://dotnet.microsoft.com/)
 [![Core CI](https://github.com/Pivtorak-a/ENORYS/actions/workflows/core.yml/badge.svg)](https://github.com/Pivtorak-a/ENORYS/actions/workflows/core.yml)
@@ -11,6 +12,9 @@
 [![Status: Research prototype](https://img.shields.io/badge/status-research%20prototype-d97706.svg)](#project-status)
 
 [Quick start](#quick-start) · [Architecture](#architecture) · [Research](#research--benchmarks) · [Documentation](#documentation) · [Contribute](#contributing)
+
+
+[Versioning policy](VERSIONING.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Demo](docs/DEMO.md)
 
 </div>
 

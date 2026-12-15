@@ -20,6 +20,10 @@ npm test
 
 For behavioural changes, include a seeded reproduction and expected versus actual results. For performance changes, report the workload, seed, environment, measurement method and trade-offs. Avoid general performance or cognition claims based on a single experiment.
 
+## Versioning
+
+Every accepted main change advances the project version and changelog. Follow [VERSIONING.md](VERSIONING.md), including the versioned PR title and squash-merge convention.
+
 ## Pull requests
 
 Keep changes focused. Add or update regression tests and relevant documentation. Preserve private observation boundaries and world-authoritative action validation. Clearly label experimental or optional behaviour and explain any changes to defaults.
