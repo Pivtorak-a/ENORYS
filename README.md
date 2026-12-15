@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="file_00000000db04821097dac075ef553bcf.png" alt="ENORYS — modular cognitive engine for autonomous AI agents and game NPCs" width="100%">
+<img src="docs/assets/enorys-banner.png" alt="ENORYS — modular cognitive engine for autonomous AI agents and game NPCs" width="100%">
 
 **A modular cognitive engine for autonomous AI agents and game NPCs.**
 
@@ -153,7 +153,7 @@ ENORYS is not a language model, a finished game-engine integration or a validate
 
 ## Contributing
 
-Bug reports, reproducible scenarios, benchmark comparisons and design critiques are welcome via [GitHub Issues](https://github.com/Pivtorak-a/ENORYS/issues). For significant changes, please discuss the scope before opening a pull request.
+Bug reports, reproducible scenarios, benchmark comparisons and design critiques are welcome via [GitHub Issues](https://github.com/Pivtorak-a/ENORYS/issues). For significant changes, please discuss the scope before opening a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for reproducibility and review guidelines.
 
 Include the scenario, seed, command, .NET version, expected result and observed result when reporting issues.
 
