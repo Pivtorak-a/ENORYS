@@ -14,7 +14,7 @@
 [Quick start](#quick-start) · [Architecture](#architecture) · [Research](#research--benchmarks) · [Documentation](#documentation) · [Contribute](#contributing)
 
 
-[Versioning policy](VERSIONING.md) · [Changelog](CHANGELOG.md)
+[Versioning policy](VERSIONING.md) · [Changelog](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Demo](docs/DEMO.md)
 
 </div>
 
