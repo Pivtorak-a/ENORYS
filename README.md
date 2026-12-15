@@ -1,9 +1,6 @@
 <div align="center">
 
-# ENORYS
-
-<!-- To activate the generated banner, upload enorys-banner.png to the repository root and uncomment the next line. -->
-<!-- <img src="enorys-banner.png" alt="ENORYS — modular cognitive engine for autonomous AI agents and game NPCs" width="100%"> -->
+<img src="file_00000000db04821097dac075ef553bcf.png" alt="ENORYS — modular cognitive engine for autonomous AI agents and game NPCs" width="100%">
 
 **A modular cognitive engine for autonomous AI agents and game NPCs.**
 
